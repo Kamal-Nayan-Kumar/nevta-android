@@ -1,0 +1,5 @@
+sdk/
+*.keystore
+*.apk
+*.idsig
+dummy.html

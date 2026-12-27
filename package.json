@@ -1,0 +1,19 @@
+{
+  "name": "neota",
+  "version": "2.0.0",
+  "description": "Hindi voice and text search for family gift registers",
+  "scripts": {
+    "test": "node search.test.cjs",
+    "build": "python3 build_data.py && node build.cjs"
+  },
+  "keywords": [],
+  "author": "Kamal Nayan Kumar",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true
+}
