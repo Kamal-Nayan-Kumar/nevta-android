@@ -1,0 +1,12 @@
+node_modules/
+upload/
+data.js
+Neota*.html
+*.apk
+*.zip
+*.keystore
+*.jks
+*.idsig
+.env*
+__pycache__/
+android/sdk/
