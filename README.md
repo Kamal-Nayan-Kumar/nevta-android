@@ -1,5 +1,7 @@
 # Nevta · नेवता
 
+[Narrated walkthrough and case study](https://www.nayan.me/projects/nevta) · 22s · fictional records and simulated voice input · English captions
+
 I built Nevta for my parents so they could ask **“आरव सिंह का नेवता कितना है?”** and find the right entry in a family gift register.
 
 **No LLM. No vector database. No backend.** The Android app searches the records on your phone. The demo APK is about 101 KB.
