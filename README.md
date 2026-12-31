@@ -1,6 +1,6 @@
 # Nevta · नेवता
 
-[Narrated walkthrough and case study](https://www.nayan.me/projects/nevta) · 22s · fictional records and simulated voice input · English captions
+[Demo video and case study](https://www.nayan.me/projects/nevta) · 22s · fictional records and simulated voice input · English captions
 
 I built Nevta for my parents so they could ask **“आरव सिंह का नेवता कितना है?”** and find the right entry in a family gift register.
 
